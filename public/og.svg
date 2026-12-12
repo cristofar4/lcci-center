@@ -30,7 +30,7 @@
     <path d="M34 64 V42 a10 10 0 0 1 20 0 V64" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
     <line x1="18" y1="64" x2="70" y2="64" stroke="url(#gold)" stroke-width="3.5" stroke-linecap="round"/>
   </g>
-  <text x="196" y="126" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#F4F1E9" letter-spacing="1">LCCI</text>
+  <text x="196" y="126" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#F4F1E9" letter-spacing="1">Aureon</text>
   <text x="196" y="156" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#A9B0BE" letter-spacing="6">CONFERENCE AND EXHIBITION CENTRE</text>
 
   <text x="90" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#F4F1E9">Where Industry</text>

@@ -393,7 +393,7 @@ export function BookingWizard() {
               <SmartImage id={venue.image} alt={venue.name} sizes="40vw" className="h-full w-full" />
             ) : (
               <div className="flex h-full items-center justify-center bg-ink-radial">
-                <span className="font-display text-2xl tracking-[0.3em] text-gold-400/40">LCCI</span>
+                <span className="font-display text-2xl tracking-[0.3em] text-gold-400/40">AUREON</span>
               </div>
             )}
             <div className="absolute inset-0 bg-gradient-to-t from-charcoal-800 to-transparent" />

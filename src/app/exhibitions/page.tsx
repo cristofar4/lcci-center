@@ -10,7 +10,7 @@ import { Store, Boxes, Building2, Handshake } from "lucide-react";
 export const metadata: Metadata = {
   title: "Exhibitions",
   description:
-    "Host trade fairs, consumer expos and industry pavilions on West Africa's premier exhibition floors at LCCI Conference and Exhibition Centre.",
+    "Host trade fairs, consumer expos and industry pavilions on West Africa's premier exhibition floors at Aureon Conference and Exhibition Centre.",
 };
 
 const FORMATS = [

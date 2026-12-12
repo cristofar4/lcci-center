@@ -15,7 +15,7 @@ import { Move3d, ArrowUpRight } from "lucide-react";
 export const metadata: Metadata = {
   title: "Venues",
   description:
-    "Explore the halls and event spaces at LCCI Conference and Exhibition Centre, from the 6,000 seat Grand Hall to executive boardrooms, with capacities, floor plans and amenities.",
+    "Explore the halls and event spaces at Aureon Conference and Exhibition Centre, from the 6,000 seat Grand Hall to executive boardrooms, with capacities, floor plans and amenities.",
 };
 
 export default function VenuesPage() {

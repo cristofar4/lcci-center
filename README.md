@@ -1,6 +1,6 @@
-# LCCI Conference and Exhibition Centre
+# Aureon Conference and Exhibition Centre
 
-The official digital platform for **LCCI Conference and Exhibition Centre**, the
+The official digital platform for **Aureon Conference and Exhibition Centre**, the
 premier destination for conferences, exhibitions, trade fairs, business summits
 and corporate events in Lagos, Nigeria.
 

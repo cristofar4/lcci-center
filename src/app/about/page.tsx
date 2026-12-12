@@ -14,7 +14,7 @@ import { Award, Globe2, Lightbulb, Users } from "lucide-react";
 export const metadata: Metadata = {
   title: "The Centre",
   description:
-    "Discover the story, vision and values behind LCCI Conference and Exhibition Centre, the premier home of business events in Lagos, Nigeria.",
+    "Discover the story, vision and values behind Aureon Conference and Exhibition Centre, the premier home of business events in Lagos, Nigeria.",
 };
 
 const VALUES = [

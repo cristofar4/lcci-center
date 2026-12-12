@@ -1,12 +1,12 @@
 export const SITE = {
-  name: "LCCI Conference and Exhibition Centre",
-  shortName: "LCCI Centre",
+  name: "Aureon Conference and Exhibition Centre",
+  shortName: "Aureon Centre",
   tagline: "Nigeria's Premier Conference and Exhibition Destination",
   description:
-    "LCCI Conference and Exhibition Centre is the leading destination for conferences, exhibitions, trade fairs, business summits and corporate events in Lagos, Nigeria. World class halls, technology forward spaces and white glove service.",
-  url: "https://lcci-centre.com",
+    "Aureon Conference and Exhibition Centre is the leading destination for conferences, exhibitions, trade fairs, business summits and corporate events in Lagos, Nigeria. World class halls, technology forward spaces and white glove service.",
+  url: "https://aureon-centre.com",
   ogImage: "/og.png",
-  email: "events@lcci-centre.com",
+  email: "events@aureon-centre.com",
   phone: "+234 700 000 5224",
   phoneHref: "+2347000005224",
   address: {

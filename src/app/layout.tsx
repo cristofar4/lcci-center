@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "business summit venue Lagos",
     "corporate event venue Nigeria",
     "convention centre Lagos",
-    "LCCI Conference and Exhibition Centre",
+    "Aureon Conference and Exhibition Centre",
   ],
   authors: [{ name: SITE.name }],
   creator: SITE.name,

@@ -69,7 +69,7 @@ export function SmartImage({
           aria-hidden
           className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 font-display text-2xl tracking-[0.3em] text-gold-400/30"
         >
-          LCCI
+          AUREON
         </div>
       )}
 

@@ -11,7 +11,7 @@ import { Mail, MapPin, Phone, Clock } from "lucide-react";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with LCCI Conference and Exhibition Centre in Lagos. Call, email or send us a message to plan your next conference, exhibition or corporate event.",
+    "Get in touch with Aureon Conference and Exhibition Centre in Lagos. Call, email or send us a message to plan your next conference, exhibition or corporate event.",
 };
 
 const CHANNELS = [

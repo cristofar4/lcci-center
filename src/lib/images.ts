@@ -1,5 +1,5 @@
 /**
- * Curated photography for the LCCI Conference and Exhibition Centre.
+ * Curated photography for the Aureon Conference and Exhibition Centre.
  * Real images are served from Unsplash and load in the visitor's browser.
  * Every <SmartImage> degrades to a branded gradient if a source is unavailable,
  * so the experience never breaks. Swap any id below for owned media in /public.

@@ -7,7 +7,7 @@ import { IMG } from "@/lib/images";
 export const metadata: Metadata = {
   title: "Gallery",
   description:
-    "A visual journey through conferences, exhibitions, galas and corporate events hosted at LCCI Conference and Exhibition Centre.",
+    "A visual journey through conferences, exhibitions, galas and corporate events hosted at Aureon Conference and Exhibition Centre.",
 };
 
 export default function GalleryPage() {

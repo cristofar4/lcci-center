@@ -43,7 +43,7 @@ export function Navbar() {
           )}
         >
           <nav className="container-wide flex h-20 items-center justify-between gap-6">
-            <Link href="/" aria-label="LCCI Centre home" className="shrink-0">
+            <Link href="/" aria-label="Aureon Centre home" className="shrink-0">
               <Logo />
             </Link>
 

@@ -127,7 +127,7 @@ export function Footer() {
         aria-hidden
         className="select-none px-6 pb-6 text-center font-display text-[20vw] font-light leading-[0.8] tracking-tighter text-white/[0.025] md:text-[16vw]"
       >
-        LCCI
+        AUREON
       </div>
     </footer>
   );

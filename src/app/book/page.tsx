@@ -6,7 +6,7 @@ import { SplitText } from "@/components/anim/split-text";
 export const metadata: Metadata = {
   title: "Book a Venue",
   description:
-    "Reserve your space at LCCI Conference and Exhibition Centre with our guided booking experience. Select a venue, date, capacity and requirements in minutes.",
+    "Reserve your space at Aureon Conference and Exhibition Centre with our guided booking experience. Select a venue, date, capacity and requirements in minutes.",
 };
 
 export default function BookPage() {

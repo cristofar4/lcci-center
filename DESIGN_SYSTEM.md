@@ -1,4 +1,4 @@
-# LCCI Conference and Exhibition Centre — Design System & Creative Direction
+# Aureon Conference and Exhibition Centre — Design System & Creative Direction
 
 > The official digital home of Nigeria's premier conference and exhibition destination.
 > Corporate luxury. Engineered prestige. Built for scale.
@@ -7,7 +7,7 @@
 
 ## 1. Brand Direction
 
-**Positioning.** LCCI Conference and Exhibition Centre is the flagship venue for
+**Positioning.** Aureon Conference and Exhibition Centre is the flagship venue for
 conferences, exhibitions, trade fairs, business summits, corporate meetings,
 product launches, training programs and executive gatherings in Lagos, Nigeria.
 The platform must read like the digital flagship of a global convention center,

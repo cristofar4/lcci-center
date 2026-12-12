@@ -13,7 +13,7 @@ import { ArrowUpRight } from "lucide-react";
 export const metadata: Metadata = {
   title: "Events",
   description:
-    "Conferences, summits, exhibitions, product launches, corporate meetings, training programs, networking and executive events at LCCI Conference and Exhibition Centre.",
+    "Conferences, summits, exhibitions, product launches, corporate meetings, training programs, networking and executive events at Aureon Conference and Exhibition Centre.",
 };
 
 export default function EventsPage() {

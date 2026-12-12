@@ -20,7 +20,7 @@ import { IMG } from "@/lib/images";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Event management, audio visual, conference facilities, exhibition support, hospitality and security services at LCCI Conference and Exhibition Centre.",
+    "Event management, audio visual, conference facilities, exhibition support, hospitality and security services at Aureon Conference and Exhibition Centre.",
 };
 
 const ICONS: Record<string, LucideIcon> = {
